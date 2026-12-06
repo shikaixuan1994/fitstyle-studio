@@ -6,8 +6,8 @@ Mac 与 Windows 的多平台创作和投稿工具。当前公开内测版本：*
 
 请在本仓库的 **Releases → v0.5.56** 下载对应压缩包。不要下载 GitHub 自动生成的 “Source code” 压缩包；它不含可运行程序。
 
-- `创作台-0.5.56-macOS-AppleSilicon.zip`：Apple Silicon Mac。
-- `创作台-0.5.56-Windows-x64.zip`：64 位 Windows 便携版。
+- `FitStyle-Studio-0.5.56-macOS-AppleSilicon.zip`：Apple Silicon Mac。
+- `FitStyle-Studio-0.5.56-Windows-x64.zip`：64 位 Windows 便携版。
 
 ## 能做什么
 
