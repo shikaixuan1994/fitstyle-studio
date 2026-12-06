@@ -1,0 +1,20 @@
+# 发布安装包通过 GitHub Release 附件上传，不进入 Git 历史。
+*.zip
+*.dmg
+*.exe
+*.app/
+
+# 不提交本机账号、草稿、API 或签名材料。
+settings.json
+draft*.json
+publish-jobs.json
+platform-accounts.json
+mobile-access.json
+Account Avatars/
+Downloaded Videos/
+Local Storage/
+Session Storage/
+Cookies
+.local-signing/
+.web-data/
+.DS_Store
